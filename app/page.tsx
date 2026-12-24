@@ -879,7 +879,7 @@ export default function Home() {
           <div className="footer-bottom">
             <span>© 2026 Centro de Osteopatía Alberto Matamoros</span>
             <span className="footer-kanji">和</span>
-            <span>Atención personalizada y bienestar corporal</span><span><Link href="/privacidad" style={{ color: "inherit" }}>Política de privacidad</Link>{" · "}<Link href="/aviso-legal" style={{ color: "inherit" }}>Aviso legal</Link></span>
+            <span>Atención personalizada y bienestar corporal</span>
           </div>
         </div>
       </footer>
@@ -964,6 +964,6 @@ export default function Home() {
           </div>
         </section>
 
-</main>
+<footer style={{ background: "#0d2b33", color: "#d8e2df", textAlign: "center", padding: "20px 24px", fontSize: 13 }}><Link href="/privacidad" style={{ color: "inherit" }}>Política de privacidad</Link>{" · "}<Link href="/aviso-legal" style={{ color: "inherit" }}>Aviso legal</Link></footer></main>
   );
 }
