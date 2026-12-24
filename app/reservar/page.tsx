@@ -668,6 +668,6 @@ export default function ReservarPage() {
           )}
         </div>
       </section>
-    </main>
+    <footer className="reserva-v2__legal"><Link href="/privacidad">Privacidad</Link><Link href="/aviso-legal">Aviso legal</Link><Link href="/cookies">Cookies</Link></footer></main>
   );
 }
