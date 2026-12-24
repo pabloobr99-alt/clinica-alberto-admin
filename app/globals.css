@@ -8897,3 +8897,8 @@ body {
   .reserva-v2__steps .active p{color:rgba(255,255,255,.9)}
   .reserva-v2__card::before{display:none!important}
 }
+
+@media (max-width:760px){
+  body:has(.reserva-v2){padding-bottom:0!important}
+  a[href="/privacidad"],a[href="/aviso-legal"],a[href="/cookies"]{display:inline-flex;align-items:center;min-height:44px;padding-top:10px;padding-bottom:10px}
+}
