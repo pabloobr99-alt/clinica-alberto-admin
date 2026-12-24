@@ -8884,3 +8884,16 @@ body {
     }
   }
 }
+
+/* Correccion: contraste de pasos, franja lateral y cabecera al hacer scroll */
+.reserva-v2__legal{display:flex;flex-wrap:wrap;gap:4px 10px;justify-content:center;padding:24px 20px;font-size:13px}
+.reserva-v2__legal a{display:inline-flex;align-items:center;min-height:44px;padding:10px 8px;color:inherit}
+@media (max-width:760px){
+  .lux-nav--scrolled{background:rgba(250,248,243,.97)!important}
+  .lux-nav:has(.mobile-menu.is-open):not(.lux-nav--scrolled){background:rgba(4,38,48,.97)!important;color:#fff}
+  .reserva-v2__steps>div{opacity:.82}
+  .reserva-v2__steps>div.active{opacity:1}
+  .reserva-v2__steps p{color:rgba(255,255,255,.82)}
+  .reserva-v2__steps .active p{color:rgba(255,255,255,.9)}
+  .reserva-v2__card::before{display:none!important}
+}
