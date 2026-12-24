@@ -8908,3 +8908,8 @@ body {
   body .lux-nav.lux-nav--scrolled{background:rgba(250,248,243,.97)!important;color:#061a24!important}
   body .lux-nav.lux-nav--scrolled .lux-brand,body .lux-nav.lux-nav--scrolled .lux-brand small{color:#061a24!important}
 }
+
+@media (max-width:760px){
+  body .lux-nav.lux-nav--scrolled:has(.mobile-menu.is-open),
+  body .lux-nav.lux-nav--scrolled.lux-nav--scrolled{background:rgba(250,248,243,.97)!important;color:#061a24!important}
+}
