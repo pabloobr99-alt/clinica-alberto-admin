@@ -8807,3 +8807,80 @@ body {
     font-size: 11px;
   }
 }
+
+/* Ajustes moviles Android: legibilidad y zonas tactiles sin cambiar el diseno */
+@media (max-width: 760px) {
+  .lux-nav--scrolled,
+  .lux-nav:has(.mobile-menu.is-open) {
+    background: rgba(4, 38, 48, .97) !important;
+    -webkit-backdrop-filter: blur(18px) saturate(1.2);
+    backdrop-filter: blur(18px) saturate(1.2);
+  }
+  .lux-nav .mobile-menu,
+  .lux-nav .mobile-menu.is-open {
+    background: #f8f3ea !important;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: 0 24px 48px rgba(4, 38, 48, .28);
+  }
+  .mobile-menu.is-open a.mobile-menu__book {
+    box-sizing: border-box;
+    min-height: 58px;
+    padding: 0 12px 0 22px !important;
+  }
+  body { padding-bottom: calc(96px + env(safe-area-inset-bottom)) !important; }
+  .mobile-floating-book { bottom: calc(14px + env(safe-area-inset-bottom)); }
+  .lux-footer { padding-bottom: 118px; }
+  .lux-footer a[href="/privacidad"],
+  .lux-footer a[href="/aviso-legal"],
+  .lux-footer a[href="/cookies"] {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 8px;
+    margin: -6px 0;
+  }
+  .reserva-v2 { display: flex; flex-direction: column; min-height: 100svh; }
+  .reserva-v2__main,
+  .reserva-v2__card,
+  .reserva-v2__panel { min-height: 0 !important; }
+  .reserva-v2__card,
+  .reserva-v2__panel { border-left: none !important; }
+  .reserva-v2__progress li,
+  .reserva-v2__progress li span { color: rgba(23, 50, 58, .78); }
+  .reserva-v2__progress li.is-active,
+  .reserva-v2__progress li.is-active span { color: #17323a; }
+  .reserva-v2__legal {
+    margin-top: auto;
+    padding: 28px 20px calc(28px + env(safe-area-inset-bottom));
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 10px;
+    justify-content: center;
+    font-size: 13px;
+  }
+  .reserva-v2__legal a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 10px 8px;
+    color: inherit;
+  }
+  footer a,
+  main a[href^="mailto:"],
+  main a[href^="http"] { overflow-wrap: anywhere; }
+  p, li { overflow-wrap: break-word; }
+}
+@supports (animation-timeline: scroll()) {
+  @media (max-width: 760px) {
+    .mobile-floating-book {
+      animation: floating-book-in linear both;
+      animation-timeline: scroll(root);
+      animation-range: 0 420px;
+    }
+    @keyframes floating-book-in {
+      0% { opacity: 0; transform: translateY(16px); pointer-events: none; }
+      100% { opacity: 1; transform: translateY(0); pointer-events: auto; }
+    }
+  }
+}
