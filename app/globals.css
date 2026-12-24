@@ -8902,3 +8902,4 @@ body {
   body:has(.reserva-v2){padding-bottom:0!important}
   a[href="/privacidad"],a[href="/aviso-legal"],a[href="/cookies"]{display:inline-flex;align-items:center;min-height:44px;padding-top:10px;padding-bottom:10px}
 }
+@media (max-width:760px){.reserva-v2{padding-bottom:0!important}}
