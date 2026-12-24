@@ -8903,3 +8903,8 @@ body {
   a[href="/privacidad"],a[href="/aviso-legal"],a[href="/cookies"]{display:inline-flex;align-items:center;min-height:44px;padding-top:10px;padding-bottom:10px}
 }
 @media (max-width:760px){.reserva-v2{padding-bottom:0!important}}
+
+@media (max-width:760px){
+  body .lux-nav.lux-nav--scrolled{background:rgba(250,248,243,.97)!important;color:#061a24!important}
+  body .lux-nav.lux-nav--scrolled .lux-brand,body .lux-nav.lux-nav--scrolled .lux-brand small{color:#061a24!important}
+}
