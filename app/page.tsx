@@ -265,13 +265,8 @@ export default function Home() {
                 <small>01</small>
                 <span>OSTEOPATÍA</span>
               </div>
-
               <div>
                 <small>02</small>
-              </div>
-
-              <div>
-                <small>03</small>
                 <span>BIENESTAR</span>
               </div>
             </div>
