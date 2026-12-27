@@ -14,22 +14,6 @@ const servicios = [
   },
   {
     numero: "02",
-    nombre: "Acupuntura",
-    concepto: "ARMONÍA",
-    japones: "気",
-    texto:
-      "Una técnica basada en la medicina tradicional china que puede integrarse dentro de una valoración personalizada.",
-  },
-  {
-    numero: "03",
-    nombre: "Dietética",
-    concepto: "CUIDADO",
-    japones: "養",
-    texto:
-      "Orientación individual para trabajar alimentación y hábitos desde un enfoque personalizado.",
-  },
-  {
-    numero: "04",
     nombre: "Moxibustión",
     concepto: "CALIDEZ",
     japones: "温",
@@ -37,7 +21,7 @@ const servicios = [
       "Una técnica tradicional basada en la aplicación de calor que puede complementar el abordaje elegido.",
   },
   {
-    numero: "05",
+    numero: "03",
     nombre: "Descargas",
     concepto: "LIBERACIÓN",
     japones: "解",

@@ -7,7 +7,6 @@ const opciones = [
   "Cuello y espalda",
   "Sobrecarga",
   "Tensión",
-  "Alimentación",
   "Quiero una valoración",
   "No sé qué necesito",
 ];
@@ -28,7 +27,7 @@ export default function QueNecesitas() {
         </h2>
 
         <p>
-          No tienes que saber si necesitas osteopatía, acupuntura
+          No tienes que saber si necesitas osteopatía
           u otra técnica. Empieza contándonos qué notas.
         </p>
       </div>

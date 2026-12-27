@@ -20,27 +20,13 @@ const services = [
   },
   {
     number: "02",
-    title: "Acupuntura",
-    japanese: "気",
-    concept: "Armonía",
-    text: "Una técnica basada en la medicina tradicional china integrada dentro de una valoración individualizada.",
-  },
-  {
-    number: "03",
-    title: "Dietética",
-    japanese: "養",
-    concept: "Cuidado",
-    text: "Orientación y acompañamiento para mejorar tus hábitos y cuidar tu bienestar desde la alimentación.",
-  },
-  {
-    number: "04",
     title: "Moxibustión",
     japanese: "温",
     concept: "Calidez",
     text: "Una técnica tradicional que utiliza el calor para complementar el abordaje terapéutico.",
   },
   {
-    number: "05",
+    number: "03",
     title: "Descargas",
     japanese: "解",
     concept: "Liberación",
@@ -258,7 +244,7 @@ export default function Home() {
             </h1>
 
             <p className="reference-hero__description">
-              Osteopatía, acupuntura y terapias naturales desde una mirada
+              Osteopatía y terapias naturales desde una mirada
               cercana, individualizada y centrada en ti.
             </p>
 
@@ -282,7 +268,6 @@ export default function Home() {
 
               <div>
                 <small>02</small>
-                <span>ACUPUNTURA</span>
               </div>
 
               <div>
@@ -339,7 +324,7 @@ export default function Home() {
         <div className="reference-hero__bottom">
           <span>ALBERTO MATAMOROS</span>
           <i />
-          <span>OSTEOPATÍA · ACUPUNTURA · TERAPIAS NATURALES</span>
+          <span>OSTEOPATÍA · TERAPIAS NATURALES</span>
         </div>
       </section>
 
@@ -606,18 +591,16 @@ export default function Home() {
             </p>
 
             <p>
-              Alberto Matamoros desarrolla su trabajo desde una valoración individualizada y una atención cercana. Su enfoque integra osteopatía, acupuntura, moxibustión y conocimientos de dietética para adaptar cada sesión a las necesidades concretas de la persona, priorizando siempre la escucha, el criterio profesional y un acompañamiento claro durante todo el proceso.
+              Alberto Matamoros desarrolla su trabajo desde una valoración individualizada y una atención cercana. Su enfoque integra osteopatía, moxibustión para adaptar cada sesión a las necesidades concretas de la persona, priorizando siempre la escucha, el criterio profesional y un acompañamiento claro durante todo el proceso.
             </p>
 
             <div className="credentials">
               <div>
-                <span>FORMACIÓN</span>
-                <strong>Técnico Superior en Dietética</strong>
               </div>
 
               <div>
                 <span>ÁREAS</span>
-                <strong>Osteopatía · Acupuntura · Moxibustión</strong>
+                <strong>Osteopatía · Moxibustión</strong>
               </div>
             </div>
 
@@ -822,7 +805,7 @@ export default function Home() {
               <div>
                 <span>CENTRO DE OSTEOPATÍA</span>
                 <h3>Alberto Matamoros</h3>
-                <p>Osteopatía · Acupuntura · Moxibustión</p>
+                <p>Osteopatía · Moxibustión</p>
               </div>
             </div>
 
