@@ -480,11 +480,11 @@ export default function Home() {
       {/* EXPERIENCE IMAGE */}
       <section className="experience-banner">
         <div className="experience-photo">
-          <div className="photo-space photo-space--wide">
-            <span>FOTOGRAFÍA DE LA CLÍNICA</span>
-            <small>Detalle · Luz natural · Tratamiento</small>
+          <img className="experience-photo__img" src="/52710_2_hqmb.jpg" alt="Camilla de la clínica de Alberto Matamoros con toallas roja y azul" />
+            
+            
           </div>
-        </div>
+        
 
         <div className="experience-overlay" />
 
