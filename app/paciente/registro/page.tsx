@@ -1,12 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "../../lib/supabase";
 
 export default function PacienteRegistroPage() {
   const router = useRouter();
+  const [reservaPendiente, setReservaPendiente] = useState(false);
+  useEffect(() => {
+    setReservaPendiente(new URLSearchParams(window.location.search).get("next") === "/reservar");
+  }, []);
 
   const [nombre, setNombre] = useState("");
   const [telefono, setTelefono] = useState("");
@@ -103,7 +107,7 @@ export default function PacienteRegistroPage() {
         );
       }
 
-      router.push("/paciente");
+      router.push(new URLSearchParams(window.location.search).get("next") === "/reservar" ? "/reservar" : "/paciente");
       router.refresh();
     } catch (err) {
       console.error(err);
@@ -239,7 +243,7 @@ export default function PacienteRegistroPage() {
               {mensaje}
 
               <Link
-                href="/paciente/login"
+                href={reservaPendiente ? "/paciente/login?next=/reservar" : "/paciente/login"}
                 className="mt-3 block font-bold text-emerald-800"
               >
                 Ir a iniciar sesión →
@@ -267,7 +271,7 @@ export default function PacienteRegistroPage() {
         <p className="mt-7 text-center text-xs text-slate-500">
           ¿Ya tienes cuenta?{" "}
           <Link
-            href="/paciente/login"
+            href={reservaPendiente ? "/paciente/login?next=/reservar" : "/paciente/login"}
             className="font-bold text-[#0b3b58]"
           >
             Iniciar sesión

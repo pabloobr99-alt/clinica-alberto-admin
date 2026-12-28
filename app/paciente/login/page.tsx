@@ -1,12 +1,16 @@
 "use client";
 
 import Link from "next/link";
-import { FormEvent, useState } from "react";
+import { FormEvent, useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
 import { supabase } from "../../lib/supabase";
 
 export default function PacienteLoginPage() {
   const router = useRouter();
+  const [reservaPendiente, setReservaPendiente] = useState(false);
+  useEffect(() => {
+    setReservaPendiente(new URLSearchParams(window.location.search).get("next") === "/reservar");
+  }, []);
 
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
@@ -59,7 +63,7 @@ export default function PacienteLoginPage() {
         );
       }
 
-      router.push("/paciente");
+      router.push(new URLSearchParams(window.location.search).get("next") === "/reservar" ? "/reservar" : "/paciente");
       router.refresh();
     } catch (err) {
       console.error(err);
@@ -165,7 +169,7 @@ export default function PacienteLoginPage() {
           <p className="text-xs text-slate-500">
             ¿Todavía no tienes cuenta?{" "}
             <Link
-              href="/paciente/registro"
+              href={reservaPendiente ? "/paciente/registro?next=/reservar" : "/paciente/registro"}
               className="font-bold text-[#0b3b58]"
             >
               Crear cuenta
