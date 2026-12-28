@@ -8962,3 +8962,109 @@ body {
   main>article li{margin-bottom:10px!important}
   main>article>footer{gap:8px 18px!important;margin-top:48px!important;padding-top:28px!important;font-size:15.5px!important}
 }
+
+/* Ajuste movil aprobado (selectores reales de la web actual). Solo movil. */
+@media (max-width:760px){
+  .site-header{padding:14px 24px!important}
+  .brand img{width:50px!important;height:50px!important}
+  .brand strong{font-size:13px!important}
+  .brand small{font-size:7px!important}
+  .menu-button{width:50px!important;height:50px!important}
+  .mobile-menu a{font-size:20px!important}
+  .mobile-menu.is-open a{min-height:56px;padding:18px 0}
+  .mobile-menu.is-open .mobile-menu-book{min-height:62px;font-size:14px}
+  .reference-hero-inner{padding:28px 24px 58px!important}
+  .reference-hero-logo{width:96px!important;height:96px!important;margin-bottom:22px!important}
+  .reference-hero .hero-eyebrow{font-size:10.5px!important;letter-spacing:.15em!important;margin-bottom:20px!important}
+  .reference-hero h1{font-size:clamp(54px,15.5vw,72px)!important;line-height:1.02!important}
+  .reference-hero .hero-description{font-size:17px!important;line-height:1.62!important;max-width:370px!important;margin-top:24px!important}
+  .reference-hero .hero-actions{gap:14px!important;margin-top:32px!important}
+  .reference-hero .button{min-height:64px!important;height:auto!important;padding:16px 22px!important;font-size:13px!important}
+  .reference-hero .hero-meta{margin-top:32px!important;gap:16px!important}
+  .reference-hero .hero-meta span{font-size:9.5px!important}
+  .reference-hero .hero-meta small{font-size:10px!important}
+  .container{width:calc(100% - 48px)}
+  .intro-section,.services-section,.process-section,.alberto-section,.clinic-section,.faq-section{padding:112px 0}
+  .section-heading{gap:28px;margin-bottom:58px}
+  .section-heading p{font-size:17px;line-height:1.7}
+  .kicker{font-size:12.5px;margin-bottom:20px}
+  .display-title{font-size:clamp(50px,13.5vw,72px);line-height:1.02}
+  .intro-copy{gap:26px}
+  .intro-copy .lead{font-size:23px;line-height:1.5}
+  .intro-copy p{font-size:17px;line-height:1.75}
+  .trust-strip div{padding:28px 18px}
+  .trust-strip strong{font-size:22px}
+  .trust-strip small{font-size:11.5px;line-height:1.5}
+  .experience-copy h2,.alberto-copy h2,.final-cta h2{font-size:clamp(46px,12.5vw,64px);line-height:1.04}
+  .experience-copy p,.alberto-copy>p,.final-cta p{font-size:17px;line-height:1.72}
+  .button{min-height:62px;padding:17px 26px;font-size:13px}
+  .v10-services{padding:96px 24px}
+  .v10-services-head{gap:24px;margin-bottom:52px}
+  .v10-services-head h2{font-size:48px}
+  .v10-services-head p{font-size:17px;line-height:1.7}
+  .v10-service-trigger{min-height:106px;padding:24px 2px}
+  .v10-service-title strong{font-size:29px}
+  .v10-service-title small{font-size:14px}
+  .v10-service-content{padding:8px 2px 36px}
+  .v10-service-content p{font-size:16.5px;line-height:1.72}
+  .v10-service-content li{font-size:15.5px;padding:13px 0}
+  .v10-needs{padding:96px 24px}
+  .v10-needs h2{font-size:62px}
+  .v10-needs-intro{font-size:17.5px;line-height:1.7}
+  .v10-need-options{gap:14px}
+  .v10-need-options a{min-height:80px;padding:20px 22px}
+  .v10-need-options span{font-size:18px}
+  .process-card{padding:34px 26px}
+  .process-card h3{font-size:27px}
+  .process-card p{font-size:16.5px;line-height:1.7}
+  .alberto-lead{font-size:23px!important;line-height:1.5}
+  .credentials li{font-size:16px;padding:17px 0}
+  .v10-reviews{padding:96px 0 104px}
+  .v10-reviews-head h2{font-size:56px}
+  .v10-reviews-head p{font-size:17px;line-height:1.7}
+  .v10-review-card{padding:36px 26px}
+  .v10-review-copy p{font-size:23px;line-height:1.5}
+  .v10-review-button{min-height:64px;font-size:13.5px}
+  .v10-schedule{padding:96px 0 116px}
+  .v10-schedule-intro{font-size:18px;line-height:1.7}
+  .v10-schedule-card{padding:34px 26px}
+  .v10-schedule-card a{min-height:64px;font-size:15px}
+  .v10-schedule-card h3{font-size:25px}
+  .faq-item button{min-height:76px;padding:22px 2px}
+  .faq-item button strong{font-size:20px;line-height:1.4}
+  .faq-answer{padding:0 28px 28px 2px}
+  .faq-answer p{font-size:16.5px;line-height:1.72}
+  .final-cta{padding:112px 24px 132px}
+  .lux-footer{padding:76px 0 calc(128px + env(safe-area-inset-bottom))}
+  .footer-brand h3{font-size:28px}
+  .footer-brand p{font-size:12px;line-height:1.7}
+  .footer-columns{gap:36px 24px}
+  .footer-columns>div>span{font-size:10.5px;margin-bottom:18px}
+  .footer-columns a,.footer-columns p{font-size:15px;line-height:1.6}
+  .footer-bottom{font-size:10px;gap:14px}
+  .mobile-floating-book{left:18px!important;right:18px!important;height:64px!important;min-height:64px!important;font-size:14.5px!important}
+  .reserva-v2__header{width:calc(100% - 48px);padding:20px 0}
+  .reserva-v2__brand img{width:46px;height:46px}
+  .reserva-v2__brand strong{font-size:14px}
+  .reserva-v2__brand small{font-size:8.5px}
+  .reserva-v2__back{min-height:52px}
+  .reserva-v2__back span{font-size:22px}
+  .reserva-v2__layout{gap:48px;padding:52px 0 72px}
+  .reserva-v2__intro{padding:0 24px}
+  .reserva-v2__lead{font-size:18px;line-height:1.68}
+  .reserva-v2__hint{padding:24px 0}
+  .reserva-v2__hint p{font-size:15.5px;line-height:1.65}
+  .reserva-v2__steps strong{font-size:14px}
+  .reserva-v2__card h2{font-size:30px}
+  .reserva-v2__legend{font-size:12.5px}
+  .reserva-v2__weekdays span{font-size:10.5px}
+  .reserva-v2__calendargrid button{min-height:0;padding:0;font-size:15px}
+  .reserva-v2__monthnav{grid-template-columns:52px 1fr 52px}
+  .reserva-v2__monthnav button{width:52px;height:52px;min-height:52px;padding:0}
+  .reserva-v2__monthnav strong{font-size:21px}
+  .reserva-v2__days button{height:84px}
+  .reserva-v2__times button{min-height:60px;font-size:15px}
+  .reserva-v2__field>span{font-size:13.5px}
+  .reserva-v2__privacy{font-size:13px;line-height:1.6}
+  .reserva-v2__submit{min-height:66px;font-size:14px}
+}
