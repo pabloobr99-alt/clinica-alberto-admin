@@ -1242,12 +1242,12 @@ button {
     linear-gradient(135deg, #98aeb1, #d9ded9 48%, #758e93);
 }
 
-.experience-overlay {
+.experience-photo__img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 58%; } .experience-overlay {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(4,21,30,.85), rgba(4,21,30,.35) 55%, rgba(4,21,30,.1)),
-    linear-gradient(to top, rgba(4,21,30,.3), transparent);
+    linear-gradient(90deg, rgba(4,21,30,.88), rgba(4,21,30,.62) 55%, rgba(4,21,30,.32)),
+    linear-gradient(to top, rgba(4,21,30,.78), transparent 65%);
 }
 
 .experience-copy {
