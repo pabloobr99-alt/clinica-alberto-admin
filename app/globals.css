@@ -8913,3 +8913,52 @@ body {
   body .lux-nav.lux-nav--scrolled:has(.mobile-menu.is-open),
   body .lux-nav.lux-nav--scrolled.lux-nav--scrolled{background:rgba(250,248,243,.97)!important;color:#061a24!important}
 }
+
+/* Ajuste movil aprobado por Alberto: mismo diseno, todo un poco mas grande y con mas aire. Solo movil. */
+@media (max-width:760px){
+  .lux-container{width:calc(100% - 48px)}
+  .lux-nav-inner{padding:16px 24px}
+  .lux-brand{font-size:19px}
+  .lux-brand small{font-size:9.5px;letter-spacing:.22em}
+  .lux-menu-button,.mobile-menu-button{width:52px;height:52px}
+  .mobile-menu a{font-size:20px;padding:18px 24px}
+  .lux-hero-content{padding:30px 24px 60px}
+  .lux-hero-logo{width:96px;height:96px;margin-bottom:24px}
+  .lux-hero-eyebrow{font-size:11.5px;letter-spacing:.24em;margin-bottom:20px}
+  .lux-hero h1{font-size:clamp(54px,15vw,72px);line-height:.98;margin-bottom:24px}
+  .lux-hero-description{font-size:17px;line-height:1.65;max-width:370px;margin-bottom:34px}
+  .lux-hero-actions{gap:14px}
+  .lux-hero-actions .lux-btn{min-height:64px;padding:18px 26px;font-size:14px}
+  .lux-hero-meta{gap:10px 22px;margin-top:34px;font-size:9.5px}
+  .lux-section{padding:104px 0}
+  .lux-section-heading{margin-bottom:56px}
+  .lux-eyebrow{font-size:11.5px;letter-spacing:.24em;margin-bottom:18px}
+  .lux-display-title{font-size:clamp(42px,11.5vw,56px);line-height:1.04;margin-bottom:22px}
+  .lux-lead{font-size:18px;line-height:1.7}
+  .lux-section :where(p,li){font-size:16.5px;line-height:1.72}
+  .lux-section h3{font-size:24px;line-height:1.25;margin-bottom:14px}
+  .lux-service-card,.lux-price-card,.lux-faq-item,.lux-testimonial-card{padding:34px 26px}
+  .lux-services-grid,.lux-prices-grid,.lux-testimonials-grid,.lux-faq-list{gap:20px}
+  .lux-btn{min-height:60px;padding:17px 28px;font-size:13.5px}
+  .mobile-floating-book a,.mobile-floating-book button{min-height:62px;font-size:14px;padding:16px 24px}
+  .lux-footer{padding:76px 0 40px}
+  .lux-footer :where(p,li,a){font-size:15.5px;line-height:1.7}
+  a[href="/privacidad"],a[href="/aviso-legal"],a[href="/cookies"]{min-height:52px;padding:14px 12px;font-size:15.5px}
+  .reserva-v2 h1{font-size:clamp(46px,12.5vw,60px);line-height:1.02;margin-bottom:22px}
+  .reserva-v2 h2{font-size:28px;line-height:1.2;margin-bottom:16px}
+  .reserva-v2__card{padding:36px 24px}
+  .reserva-v2__card :where(p,li){font-size:16.5px;line-height:1.7}
+  .reserva-v2__steps{gap:16px;margin-bottom:30px}
+  .reserva-v2__steps p{font-size:13.5px;line-height:1.45}
+  .reserva-v2 :where(button),.reserva-v2 .lux-btn{min-height:60px;padding:16px 24px;font-size:14px}
+  .reserva-v2 input,.reserva-v2 select,.reserva-v2 textarea{min-height:56px;font-size:16.5px;padding:14px 16px}
+  .reserva-v2 label{font-size:15px;margin-bottom:10px}
+  .reserva-v2__legal{gap:6px 14px;padding:28px 24px;font-size:14.5px}
+  .reserva-v2__legal a{min-height:50px;padding:13px 10px}
+  body:has(main>article>h1) main{padding:64px 26px 48px!important}
+  main>article>h1{font-size:clamp(2.35rem,9.5vw,3rem)!important;line-height:1.08!important;margin-bottom:28px!important}
+  main>article>h2{font-size:1.55rem!important;line-height:1.25!important;margin:42px 0 12px!important}
+  main>article p,main>article li{font-size:17px!important;line-height:1.78!important}
+  main>article li{margin-bottom:10px!important}
+  main>article>footer{gap:8px 18px!important;margin-top:48px!important;padding-top:28px!important;font-size:15.5px!important}
+}
