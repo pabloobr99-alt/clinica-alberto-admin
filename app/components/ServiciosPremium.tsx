@@ -36,7 +36,7 @@ export default function ServiciosPremium() {
   return (
     <section className="v10-services" id="servicios-premium">
       <header className="v10-services-head">
-        <span>TRATAMIENTOS</span>
+        <span>HERRAMIENTAS</span>
 
         <h2>
           Diferentes técnicas.
