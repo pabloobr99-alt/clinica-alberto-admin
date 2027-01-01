@@ -43,7 +43,7 @@ const process = [
 
 const faqs = [
   {
-    question: "¿Tengo que elegir un tratamiento al reservar?",
+    question: "¿Tengo que elegir una herramienta al reservar?",
     answer:
       "No. Indica brevemente el motivo de tu consulta. Alberto valorará tu situación y determinará qué enfoque puede ser el más adecuado.",
   },
@@ -255,7 +255,7 @@ export default function Home() {
               </a>
 
               <a href="#servicios" className="reference-button reference-button--outline">
-                <span>Conocer tratamientos</span>
+                <span>Conocer herramientas</span>
                 <i>↓</i>
               </a>
             </div>
@@ -279,7 +279,7 @@ export default function Home() {
             <div className="reference-hero__photo">
               <Image
                 src="/hero-espalda.png"
-                alt="Tratamiento de osteopatía"
+                alt="Herramienta de osteopatía"
                 fill
                 priority
                 sizes="(max-width: 1050px) 80vw, 45vw"
@@ -354,7 +354,7 @@ export default function Home() {
             <div className="intro-copy" data-reveal>
               <p className="intro-lead">
                 Cada cuerpo tiene una historia distinta. Por eso, una sesión
-                no debería empezar eligiendo un tratamiento de una lista.
+                no debería empezar eligiendo una herramienta de una lista.
               </p>
 
               <p>
@@ -634,7 +634,7 @@ export default function Home() {
             <div className="clinic-shot clinic-shot--large clinic-shot--photo">
               <Image
                 src="/centro-consulta.jpg"
-                alt="Sala de tratamiento del Centro de Osteopatía Alberto Matamoros"
+                alt="Sala de herramientas del Centro de Osteopatía Alberto Matamoros"
                 fill
                 sizes="(max-width: 900px) 100vw, 65vw"
                 className="clinic-real-photo"
